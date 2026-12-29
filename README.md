@@ -11,14 +11,22 @@ I lead **iTeam**, a university student tech community, and help coordinate techn
 - **Web:** PHP, foundational JavaScript, HTML and CSS
 - **Other:** software testing, Git and Python fundamentals
 
-## Selected repositories
+## Selected projects
 
 | Repository | Focus |
 | --- | --- |
-| [UniversityWork](https://github.com/Rakan-ALqhaiwi/UniversityWork) | University coursework and programming exercises |
-| [IBuild](https://github.com/Rakan-ALqhaiwi/IBuild) | Java and object-oriented programming practice |
-| [CodeforcesHub](https://github.com/Rakan-ALqhaiwi/CodeforcesHub) | Competitive programming practice |
+| [Campus Workshop Registration](https://github.com/Rakan-ALqhaiwi/Campus-Workshop-Registration) | Academic PHP/MySQL workshop registration and role-based access |
 | [QueueFlex](https://github.com/Rakan-ALqhaiwi/QueueFlex) | Academic entrepreneurship and project planning |
+
+## Coursework and practice
+
+| Repository | Focus |
+| --- | --- |
+| [Java University Exercises](https://github.com/Rakan-ALqhaiwi/Java-University-Exercises) | University programming assignments and Java exercises |
+| [iBuild Java OOP Exercises](https://github.com/Rakan-ALqhaiwi/iBuild-Java-OOP-Exercises) | Object-oriented programming training |
+| [CodeforcesHub](https://github.com/Rakan-ALqhaiwi/CodeforcesHub) | Competitive programming solutions in Java |
+| [Gym Workout Tracker](https://github.com/Rakan-ALqhaiwi/Gym-Workout-Tracker) | Front-end workout tracking practice |
+| [Super Plate HTML Menu](https://github.com/Rakan-ALqhaiwi/Super-Plate-HTML-Menu) | Introductory HTML practice |
 
 ## Connect
 
