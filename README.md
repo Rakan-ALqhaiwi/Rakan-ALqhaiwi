@@ -15,6 +15,7 @@ I lead **iTeam**, a university student tech community, and help coordinate techn
 
 | Repository | Focus |
 | --- | --- |
+| [Dental Clinic Management System](https://github.com/Rakan-ALqhaiwi/Dental-Clinic-Management-System) | Academic Java Swing, JDBC and Apache Derby desktop application |
 | [Campus Workshop Registration](https://github.com/Rakan-ALqhaiwi/Campus-Workshop-Registration) | Academic PHP/MySQL workshop registration and role-based access |
 | [QueueFlex](https://github.com/Rakan-ALqhaiwi/QueueFlex) | Academic entrepreneurship and project planning |
 
