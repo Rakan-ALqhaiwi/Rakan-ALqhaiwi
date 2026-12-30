@@ -10,7 +10,7 @@ I'm a third-year Software Engineering student at Al-Zaytoonah University of Jord
 | --- | --- | --- |
 | [Dental Clinic Management System](https://github.com/Rakan-ALqhaiwi/Dental-Clinic-Management-System) | Academic desktop application for patient records, appointments and billing. | Java, Swing, JDBC, Apache Derby |
 | [Campus Workshop Registration](https://github.com/Rakan-ALqhaiwi/Campus-Workshop-Registration) | Academic web application for workshop booking and role-based access. | PHP, MySQL |
-| [QueueFlex](https://github.com/Rakan-ALqhaiwi/QueueFlex) | Virtual queue concept for an Entrepreneurship and Project Planning course. | Business planning, feasibility, prototyping |
+| **QueueFlex** (private repository) | Virtual queue concept for an Entrepreneurship and Project Planning course. | Business planning, feasibility, prototyping |
 
 ## Technical Skills
 
