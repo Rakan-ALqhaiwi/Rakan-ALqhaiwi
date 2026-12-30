@@ -16,7 +16,7 @@ I'm a third-year Software Engineering student with a passion for problem solving
 ## Connect with Me
 
 <p align="left">
-  <a href="www.linkedin.com/in/rakan-alqhaiwi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rakan-alqhaiwi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://codeforces.com/profile/Rakan_Alqhiwi"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="Codeforces" /></a>
 </p>
 
